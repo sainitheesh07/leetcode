@@ -22,7 +22,6 @@ class Solution {
                 }
             }
         }
-        System.out.println(hs.size());
         Iterator<Integer> res=hs.iterator();
         int odd=0;
         while(res.hasNext()){
